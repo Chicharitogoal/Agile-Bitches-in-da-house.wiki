@@ -1,4 +1,2 @@
-Welcome to the Agile-Bitches-in-da-house wiki!
-
-
-Hier entsteht das SmartCleaning Wiki
+Dies ist das SmartCleaning Wiki: 
+Hier ist unser Server: 
